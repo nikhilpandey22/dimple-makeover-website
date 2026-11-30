@@ -1,0 +1,8 @@
+{
+  "name": "Remix Dimple Makeover Elite",
+  "description": "A luxurious, modern digital transformation for high-end beauty salon services, academy training, and seamless appointment scheduling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

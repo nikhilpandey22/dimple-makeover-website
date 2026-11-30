@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Business &amp; SEO Settings | Dimple Makeover Admin</title>
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="navbar" aria-label="Primary Navigation">
+        <a href="index.html#home" class="logo" data-biz="brandName">Dimple Makeover</a>
+
+        <ul class="nav-links" id="primaryNav">
+          <li><a href="index.html#home" class="nav-link">Home</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="academy.html" class="nav-link">Academy</a></li>
+          <li><a href="guides.html" class="nav-link">Guides</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div class="header-actions">
+          <a href="index.html" class="header-cta">View Live Site</a>
+          <button
+            type="button"
+            class="hamburger"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="primaryNav"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main class="admin-shell surface-ivory">
+      <div class="container">
+        <div class="admin-header-bar">
+          <div>
+            <div class="editorial-kicker">Studio Management · Local Browser Sync</div>
+            <h1 class="section-title" style="margin-bottom:8px;">Business &amp; SEO Settings</h1>
+            <p class="section-lead">
+              Manage official contact numbers, WhatsApp, studio details, branding, and per-page SEO
+              metadata. Changes sync immediately across all public pages in this browser, and can
+              be exported as JSON for permanent site updates.
+            </p>
+          </div>
+          <a href="index.html" class="btn btn-secondary">Preview Homepage</a>
+        </div>
+
+        <form id="adminSettingsForm">
+          <!-- Business Contact & Identity -->
+          <section class="admin-panel">
+            <h2>1. Business Contact &amp; Identity</h2>
+            <p>
+              Updating the phone or WhatsApp number here automatically updates every click-to-call
+              and WhatsApp button across Home, Services, Academy, About, Guides, and Contact.
+            </p>
+
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="admBrandName">Business Name / Logo Wordmark</label>
+                <input id="admBrandName" type="text" name="brandName" required />
+              </div>
+
+              <div class="form-group">
+                <label for="admLogoUrl">Website Logo Image URL (Optional)</label>
+                <input
+                  id="admLogoUrl"
+                  type="text"
+                  name="logoUrl"
+                  placeholder="Leave blank to use editorial wordmark"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="admContactDisplay">Official Business Phone (Display)</label>
+                <input id="admContactDisplay" type="text" name="contactDisplay" required />
+              </div>
+
+              <div class="form-group">
+                <label for="admWhatsappDigits">WhatsApp Number (Country Code + Digits)</label>
+                <input id="admWhatsappDigits" type="text" name="whatsappDigits" required />
+              </div>
+
+              <div class="form-group">
+                <label for="admEmail">Business Email</label>
+                <input id="admEmail" type="email" name="email" required />
+              </div>
+
+              <div class="form-group">
+                <label for="admHours">Opening Hours</label>
+                <input id="admHours" type="text" name="openingHours" required />
+              </div>
+
+              <div class="form-group full-width">
+                <label for="admAddress">Business Address</label>
+                <input id="admAddress" type="text" name="address" required />
+              </div>
+
+              <div class="form-group">
+                <label for="admInstagram">Instagram URL</label>
+                <input id="admInstagram" type="url" name="instagramUrl" />
+              </div>
+
+              <div class="form-group">
+                <label for="admSeoImage">Default SEO / Social Share Image</label>
+                <input id="admSeoImage" type="text" name="seoImage" />
+              </div>
+
+              <div class="form-group full-width">
+                <label for="admBizDesc">Business Description</label>
+                <textarea id="admBizDesc" name="businessDescription" rows="3"></textarea>
+              </div>
+            </div>
+          </section>
+
+          <!-- Page SEO Titles & Descriptions -->
+          <section class="admin-panel">
+            <h2>2. SEO Page Titles &amp; Meta Descriptions</h2>
+            <p>
+              Keep page titles between 30–60 characters and meta descriptions between 120–160
+              characters for optimal Google Search display.
+            </p>
+
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="seoHomeTitle">Home Page Title</label>
+                <input id="seoHomeTitle" type="text" name="seo_home_title" />
+              </div>
+              <div class="form-group">
+                <label for="seoHomeDesc">Home Meta Description</label>
+                <input id="seoHomeDesc" type="text" name="seo_home_desc" />
+              </div>
+
+              <div class="form-group">
+                <label for="seoServicesTitle">Services Page Title</label>
+                <input id="seoServicesTitle" type="text" name="seo_services_title" />
+              </div>
+              <div class="form-group">
+                <label for="seoServicesDesc">Services Meta Description</label>
+                <input id="seoServicesDesc" type="text" name="seo_services_desc" />
+              </div>
+
+              <div class="form-group">
+                <label for="seoAcademyTitle">Academy Page Title</label>
+                <input id="seoAcademyTitle" type="text" name="seo_academy_title" />
+              </div>
+              <div class="form-group">
+                <label for="seoAcademyDesc">Academy Meta Description</label>
+                <input id="seoAcademyDesc" type="text" name="seo_academy_desc" />
+              </div>
+
+              <div class="form-group">
+                <label for="seoAboutTitle">About Page Title</label>
+                <input id="seoAboutTitle" type="text" name="seo_about_title" />
+              </div>
+              <div class="form-group">
+                <label for="seoAboutDesc">About Meta Description</label>
+                <input id="seoAboutDesc" type="text" name="seo_about_desc" />
+              </div>
+
+              <div class="form-group">
+                <label for="seoContactTitle">Contact Page Title</label>
+                <input id="seoContactTitle" type="text" name="seo_contact_title" />
+              </div>
+              <div class="form-group">
+                <label for="seoContactDesc">Contact Meta Description</label>
+                <input id="seoContactDesc" type="text" name="seo_contact_desc" />
+              </div>
+
+              <div class="form-group">
+                <label for="seoGuidesTitle">Guides Page Title</label>
+                <input id="seoGuidesTitle" type="text" name="seo_guides_title" />
+              </div>
+              <div class="form-group">
+                <label for="seoGuidesDesc">Guides Meta Description</label>
+                <input id="seoGuidesDesc" type="text" name="seo_guides_desc" />
+              </div>
+            </div>
+          </section>
+
+          <div class="admin-actions-bar">
+            <button type="submit" class="btn btn-primary">Save &amp; Apply Settings</button>
+            <button type="button" id="exportSettingsBtn" class="btn btn-secondary">
+              Export Settings JSON
+            </button>
+            <button type="button" id="resetSettingsBtn" class="btn btn-secondary">
+              Reset to Verified Defaults
+            </button>
+          </div>
+
+          <div id="adminStatusToast" class="admin-status-toast" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </main>
+
+    <script src="/script.js"></script>
+  </body>
+</html>
